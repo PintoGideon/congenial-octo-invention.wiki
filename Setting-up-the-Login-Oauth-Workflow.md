@@ -14,6 +14,7 @@
 6. The `logOut mutation` just returns an empty object with the property `didRequest` set to true.
 
 **Client**
+
 7. We will create a Login Component to enable the user to sign in via the client. When the user clicks the SignIn button, we will query the `authURL` field. When successfully authorized, Google will redirect the user to the client url specified in the Google Developer Console (http://localhost:3000)
 
 8. The `useEffect` hook is created to check if a code exists in the url parameter, once the user has been redirected to the login component. If it does, we will run the `logIn mutation` and pass in the code as input.
