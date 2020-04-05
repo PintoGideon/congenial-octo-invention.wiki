@@ -13,7 +13,7 @@
 
 6. The `logOut mutation` just returns an empty object with the property `didRequest` set to true.
 
-**Client**
+**Client**:
 
 7. We will create a Login Component to enable the user to sign in via the client. When the user clicks the SignIn button, we will query the `authURL` field. When successfully authorized, Google will redirect the user to the client url specified in the Google Developer Console (http://localhost:3000)
 
